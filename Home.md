@@ -1,4 +1,4 @@
 
    Social meadi app (instagram , facebook , twitter clone) 
 
- [demo](https://social-media-app-32.herokuapp.com/)
+ [demo](https://instagram-clone-32.herokuapp.com/)
